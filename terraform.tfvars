@@ -1,0 +1,5 @@
+rg_name        = "ubed1"
+rg_location    = "East US"
+stg_name       = "ubed1stg1"
+# stg_name1      = "ubed1stg21"
+# container_name = "tfstate"
